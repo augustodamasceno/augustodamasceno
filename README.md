@@ -41,15 +41,14 @@ Vim and Neovim setups.
 
 ### Skills
 
-| Area | Technologies |
-|---|---|
-| Programming | C · C++ · C# · Python · Bash |
-| Engineering | MATLAB · Simulink · AMD/Xilinx FPGA |
-| AI & Data Science | TensorFlow · PyTorch · Scikit-learn · Pandas · NumPy · PyGAD · skfuzzy |
-| Advanced AI | LLM · RAG · MCP · Neural Networks · PCA · Genetic Algorithms · Fuzzy Logic |
-| Infrastructure | Linux · Docker · Kubernetes · AWS · Ansible |
-| Data & Viz | PostgreSQL · Grafana · Plotly |
-| Trading | NinjaTrader · IBKR TWS · MetaTrader 5 |
+| Category | Technologies & Concepts |
+| :--- | :--- |
+| **Languages** | C, C++, Python, C#, Bash |
+| **Systems & Hardware** | MATLAB, Simulink, AMD/Xilinx FPGA, Safety-Critical Architecture, Deterministic Design |
+| **Machine Learning & Logic** | TensorFlow, PyTorch, Scikit-learn, Neural Networks, Genetic Algorithms, Fuzzy Logic, LLM/RAG, PCA |
+| **Infrastructure & Cloud** | Linux, Docker, Kubernetes, AWS, Ansible |
+| **Data & Observability** | PostgreSQL, Grafana, Plotly, Pandas, NumPy |
+| **Quantitative Infrastructure** | NinjaTrader, Interactive Brokers (IBKR TWS), MetaTrader 5 |
 
 ---
 
