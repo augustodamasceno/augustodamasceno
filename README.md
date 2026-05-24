@@ -1,6 +1,6 @@
 # Augusto Damasceno
 
-Computer Engineer · AI · Embedded Systems · Quant Trading
+Computer Engineer | Embedded Systems | Low-Latency Architecture | Machine Learning
 
 I build high-performance systems where software meets hardware, specializing in low-latency execution and autonomous AI.
 
