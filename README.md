@@ -57,7 +57,7 @@ Co-author. *Neural Networks*, Vol. 143, 2021. AI acceleration on Xilinx FPGA.
 | **Critical & Embedded Systems** | Safety Assessment (FHA/FTA/FMEA), Safety-Critical Architecture, Markov Chains, Reliability Analysis, Sensor Fusion, AMD/Xilinx FPGA, MATLAB/Simulink |
 | **AI Agents & LLMs** | Traceable Agent Orchestration, Spec-Driven Development, RAG, LLM Evaluation, On-Premise LLMs (vLLM) |
 | **Machine Learning** | TensorFlow, PyTorch, Scikit-learn, Neural Networks, Computer Vision, Genetic Algorithms, Fuzzy Logic, PCA |
-| **Infrastructure & Data** | Linux, Docker, Kubernetes, AWS, Ansible, PostgreSQL/pgvector, Grafana, Plotly, Pandas, NumPy |
+| **Infrastructure & Data** | Linux, Docker, AWS, Ansible, PostgreSQL/pgvector, Grafana, Plotly, Pandas, NumPy |
 | **Quantitative Trading** | NinjaTrader, Interactive Brokers (IBKR TWS), MetaTrader 5 |
 
 ---
